@@ -1,0 +1,13 @@
+# Android Signing Configuration
+# DO NOT commit this file to version control!
+# 
+# Instructions:
+# 1. Generate keystore: 
+#    keytool -genkey -v -keystore ug-free-net-key.jks -keyalg RSA -keysize 2048 -validity 10000 -alias ug-free-net
+# 2. Fill in the values below with your actual passwords
+# 3. Place ug-free-net-key.jks in the android/ folder
+
+storePassword=YOUR_KEYSTORE_PASSWORD_HERE
+keyPassword=YOUR_KEY_PASSWORD_HERE
+keyAlias=ug-free-net
+storeFile=ug-free-net-key.jks
